@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yogitha Gorantla | Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+line-height:1.6;
+}
+
+/* Navbar */
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#222;
+padding:15px 0;
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav ul li{
+margin:5px 15px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#00d4ff;
+}
+
+/* Hero */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#007bff,#00d4ff);
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:white;
+color:#007bff;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* Sections */
+section{
+padding:90px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:2rem;
+margin-bottom:40px;
+color:#007bff;
+}
+
+/* Cards */
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+margin-bottom:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* Skills */
+.skills-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+}
+
+.skill{
+background:white;
+padding:15px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 4px 8px rgba(0,0,0,.1);
+font-weight:bold;
+transition:.3s;
+}
+
+.skill:hover{
+background:#007bff;
+color:white;
+}
+
+/* Projects */
+.projects-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+/* Contact */
+.contact{
+text-align:center;
+}
+
+.contact a{
+color:#007bff;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Footer */
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Animation */
+.hidden{
+opacity:0;
+transform:translateY(40px);
+transition:all 1s;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.2rem;
+}
+
+.section-title{
+font-size:1.6rem;
+}
+
+nav ul{
+flex-direction:row;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#certifications">Certificates</a></li>
+<li><a href="#resume">Resume</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+<h1>Hi, I'm Yogitha Gorantla</h1>
+<p>Artificial Intelligence & Machine Learning Student</p>
+<a href="#projects" class="btn">View My Projects</a>
+</section>
+
+<!-- About -->
+<section id="about" class="hidden">
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+<p>
+Artificial Intelligence and Machine Learning undergraduate with a strong
+foundation in Python, Data Structures and Machine Learning concepts.
+Passionate about building AI-driven solutions and solving real-world
+problems using technology. Seeking opportunities to gain practical
+industry experience through internships and innovative projects.
+</p>
+</div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="hidden">
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill">Python</div>
+<div class="skill">C</div>
+<div class="skill">Java</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">NumPy</div>
+<div class="skill">Pandas</div>
+<div class="skill">Scikit-learn</div>
+<div class="skill">Matplotlib</div>
+<div class="skill">Git</div>
+<div class="skill">VS Code</div>
+<div class="skill">Jupyter Notebook</div>
+
+</div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="hidden">
+<h2 class="section-title">Projects</h2>
+
+<div class="projects-container">
+
+<div class="card">
+<h3>AI-Based Placement Predictor</h3>
+<p>
+Developed a machine learning model to predict student placement outcomes
+based on academic performance and skill parameters using Python and
+Scikit-learn.
+</p>
+</div>
+
+<div class="card">
+<h3>Calculator</h3>
+<p>
+Responsive calculator built using HTML, CSS and JavaScript.
+</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>
+Personal portfolio website showcasing skills, projects,
+education and certifications.
+</p>
+</div>
+
+<div class="card">
+<h3>Image Gallery</h3>
+<p>
+Responsive image gallery with hover effects and clean UI.
+</p>
+</div>
+
+<div class="card">
+<h3>Music Player</h3>
+<p>
+Interactive music player featuring play, pause, next,
+previous and volume controls.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- Education -->
+<section id="education" class="hidden">
+<h2 class="section-title">Education</h2>
+
+<div class="card">
+<h3>B.Tech in Artificial Intelligence & Machine Learning</h3>
+<p>Vignan's Lara Institute of Technology and Science</p>
+<p>2024 – 2028</p>
+</div>
+
+<div class="card">
+<h3>Intermediate</h3>
+<p>Narayana Junior College</p>
+</div>
+
+<div class="card">
+<h3>Schooling</h3>
+<p>Intel High School</p>
+</div>
+
+</section>
+
+<!-- Certifications -->
+<section id="certifications" class="hidden">
+<h2 class="section-title">Certifications</h2>
+
+<div class="card">
+<ul>
+<li>Python Programming Certification</li>
+<li>Java Programming Certification</li>
+<li>C Programming Certification</li>
+<li>AI for Beginners Certification</li>
+<li>TCS iON Presentation Skills Certification</li>
+</ul>
+</div>
+
+</section>
+
+<!-- Resume -->
+<section id="resume" class="hidden">
+<h2 class="section-title">Resume</h2>
+
+<div class="card" style="text-align:center;">
+<p>
+Click below to download my latest resume.
+</p>
+
+<br>
+
+<a href="Gorantla_Yogitha_Updated_Resume_v3.pdf"
+download
+class="btn">
+Download Resume
+</a>
+
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact hidden">
+<h2 class="section-title">Contact Me</h2>
+
+<div class="card">
+
+<p><strong>Email:</strong> yogithagorantla59@gmail.com</p>
+
+<p><strong>Phone:</strong> +91 9949571125</p>
+
+<p>
+<strong>LinkedIn:</strong>
+<a href="https://www.linkedin.com/in/yogitha-gorantla-6a18b53b6"
+target="_blank">
+View My LinkedIn Profile
+</a>
+</p>
+
+<p><strong>Location:</strong> Guntur, Andhra Pradesh</p>
+
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 Yogitha Gorantla | AIML Portfolio</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries)=>{
+entries.forEach((entry)=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".hidden").forEach((el)=>{
+observer.observe(el);
+});
+</script>
+
+</body>
+</html>
